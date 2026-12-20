@@ -81,6 +81,8 @@ For the current PlantCare development workflow:
 3. Rootless Docker remains installed and available, but using the development container is not mandatory.
 4. Containerization may be reconsidered when a concrete development or CI requirement justifies the added infrastructure.
 
+The approved boundaries for agent operations across the repository, GitHub, CI/CD, and production are defined in the [agent permission model](agent-permission-model.md). This experiment describes technical environment findings; it does not grant or change those permissions.
+
 This is an adoption decision, not a cleanup action. It does not uninstall Docker, remove the experimental `.devcontainer/` files, or delete images, containers, networks, or volumes.
 
 ## 8. Lessons Learned
